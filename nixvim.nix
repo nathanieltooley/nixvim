@@ -24,7 +24,7 @@ in
     ./config/plugins/kickstart/lint.nix
     ./config/plugins/kickstart/autopairs.nix
 
-    ./config/plugins/custom/arena.nix
+    ./config/plugins/custom/aerial.nix
     ./config/plugins/custom/early-retirement.nix
     ./config/plugins/custom/rustaceanvim.nix
     ./config/plugins/custom/toggleterm.nix
@@ -156,6 +156,14 @@ in
       action = "<cmd>ToggleTerm size=15 direction=horizontal<CR>";
       options = {
         desc = "[T]oggle [T]erminal";
+      };
+    }
+    {
+      mode = "n";
+      key = "<leader>ta";
+      action = "<cmd>AerialToggle! right<cr>";
+      options = {
+        desc = "[T]oggle [A]erial";
       };
     }
     {
