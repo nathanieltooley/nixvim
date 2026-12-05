@@ -32,15 +32,10 @@ in
   ];
 
   colorschemes = {
-    tokyonight = {
+    dracula = {
       enable = true;
       settings = {
-        style = "night";
-        styles = {
-          comments = {
-            italic = false;
-          };
-        };
+        italic_comment = true;
       };
     };
   };
@@ -74,6 +69,8 @@ in
     # Show line numbers
     number = true;
     mouse = "a";
+
+    foldenable = true;
 
     # Don't show the mode, since it's already in the statusline
     showmode = false;

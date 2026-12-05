@@ -77,18 +77,6 @@
             imports = [ inputs.nixvim.homeModules.nixvim ];
             programs.nixvim = import ./nixvim.nix { inherit pkgs lib config; };
           };
-
-        darwinModules.default =
-          {
-            config,
-            pkgs,
-            lib,
-            ...
-          }:
-          {
-            imports = [ inputs.nixvim.darwinModules.nixvim ];
-            programs.nixvim = import ./nixvim.nix { inherit pkgs lib config; };
-          };
       };
     };
 }
