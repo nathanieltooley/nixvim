@@ -61,6 +61,11 @@
           auto_show = false;
           auto_show_delay_ms = 500;
         };
+
+        menu = {
+          auto_show = false;
+        };
+
       };
 
       sources = {
