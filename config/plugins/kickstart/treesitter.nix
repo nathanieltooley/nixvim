@@ -57,14 +57,16 @@
       # sql
       # scss
       # twig
-      # tsx
-      # typescript
+      tsx
+      typescript
 
       # Web - other
       # astro
       # nginx
       # svelte
     ];
+
+    indent.enable = true;
 
     settings = {
       # Installing tree-sitter grammars from nvim-treesitter
@@ -78,13 +80,6 @@
 
         # Some languages depend on vim's regex highlighting system for indent rules.
         additional_vim_regex_highlighting = [
-          "ruby"
-        ];
-      };
-
-      indent = {
-        enable = true;
-        disable = [
           "ruby"
         ];
       };
