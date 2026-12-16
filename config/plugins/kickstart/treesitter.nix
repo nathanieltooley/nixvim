@@ -20,7 +20,8 @@
       query # treesitter queries
       vim
       vimdoc
-      # lua
+      lua
+      teal
       # luadoc
 
       # General Development
