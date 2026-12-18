@@ -67,7 +67,12 @@
       # svelte
     ];
 
-    indent.enable = true;
+    indent = {
+      enable = true;
+      disable = [
+        "teal"
+      ];
+    };
 
     settings = {
       # Installing tree-sitter grammars from nvim-treesitter

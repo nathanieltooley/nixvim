@@ -113,6 +113,10 @@
           # };
         };
       };
+
+      teal_ls = {
+        enable = true;
+      };
     };
 
     keymaps = {
