@@ -116,6 +116,7 @@
 
       teal_ls = {
         enable = true;
+        package = null;
       };
     };
 
